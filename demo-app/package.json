@@ -1,0 +1,15 @@
+{
+  "name": "quantum-converter-demo",
+  "version": "1.0.0",
+  "description": "NPM to EXE Converter — Interactive Demo Application",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve . --port 3000",
+    "build": "node build-static.js",
+    "preview": "npx serve dist --port 4000"
+  },
+  "keywords": ["electron", "npm-to-exe", "desktop", "converter"],
+  "author": "Santhosh A",
+  "license": "MIT",
+  "devDependencies": {}
+}
